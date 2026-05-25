@@ -1,0 +1,52 @@
+{
+  "members": [
+    {
+      "pokemon_name": "garchomp",
+      "ability": "rough-skin",
+      "item": "rocky-helmet",
+      "moves": ["earthquake", "dragon-claw", "stone-edge", "swords-dance"],
+      "evs": {"hp": 4, "attack": 252, "defense": 0, "sp_attack": 0, "sp_defense": 0, "speed": 252},
+      "nature": "고집"
+    },
+    {
+      "pokemon_name": "greninja",
+      "ability": "protean",
+      "item": "mystic-water",
+      "moves": ["surf", "ice-beam", "dark-pulse", "u-turn"],
+      "evs": {"hp": 0, "attack": 0, "defense": 4, "sp_attack": 252, "sp_defense": 0, "speed": 252},
+      "nature": "수줍음"
+    },
+    {
+      "pokemon_name": "tyranitar",
+      "ability": "sand-stream",
+      "item": "choice-scarf",
+      "moves": ["rock-slide", "crunch", "earthquake", "ice-punch"],
+      "evs": {"hp": 4, "attack": 252, "defense": 0, "sp_attack": 0, "sp_defense": 0, "speed": 252},
+      "nature": "고집"
+    },
+    {
+      "pokemon_name": "clefable",
+      "ability": "magic-guard",
+      "item": "leftovers",
+      "moves": ["moonblast", "soft-boiled", "calm-mind", "thunder-wave"],
+      "evs": {"hp": 252, "attack": 0, "defense": 160, "sp_attack": 0, "sp_defense": 96, "speed": 0},
+      "nature": "겁쟁이"
+    },
+    {
+      "pokemon_name": "corviknight",
+      "ability": "pressure",
+      "item": "sitrus-berry",
+      "moves": ["brave-bird", "iron-head", "bulk-up", "roost"],
+      "evs": {"hp": 252, "attack": 4, "defense": 252, "sp_attack": 0, "sp_defense": 0, "speed": 0},
+      "nature": "신중"
+    },
+    {
+      "pokemon_name": "rotom-heat",
+      "ability": "levitate",
+      "item": "magnet",
+      "moves": ["thunderbolt", "overheat", "volt-switch", "will-o-wisp"],
+      "evs": {"hp": 252, "attack": 0, "defense": 0, "sp_attack": 252, "sp_defense": 4, "speed": 0},
+      "nature": "수줍음"
+    }
+  ]
+}

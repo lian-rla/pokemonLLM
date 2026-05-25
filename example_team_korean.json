@@ -1,0 +1,28 @@
+{
+  "members": [
+    {
+      "pokemon_name": "한카리아스",
+      "ability": "거친피부",
+      "item": "부드러운모래",
+      "moves": ["지진", "역린", "스텔스록", "불꽃엄니"],
+      "evs": {"hp": 4, "attack": 252, "defense": 0, "sp_attack": 0, "sp_defense": 0, "speed": 252},
+      "nature": "고집"
+    },
+    {
+      "pokemon_name": "개구ninja",
+      "ability": "변환자재",
+      "item": "신비의물방울",
+      "moves": ["파도타기", "냉동빔", "악의파동", "U턴"],
+      "evs": {"hp": 0, "attack": 0, "defense": 4, "sp_attack": 252, "sp_defense": 0, "speed": 252},
+      "nature": "수줍음"
+    },
+    {
+      "pokemon_name": "한카리아스",
+      "ability": "모래숨기",
+      "item": "먹다남은음식",
+      "moves": ["지진", "드래곤크루", "불꽃엄니", "스텔스록"],
+      "evs": {"hp": 252, "attack": 4, "defense": 0, "sp_attack": 0, "sp_defense": 252, "speed": 0},
+      "nature": "신중"
+    }
+  ]
+}
